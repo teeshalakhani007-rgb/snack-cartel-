@@ -1,0 +1,6 @@
+{
+  "name": "The Snack Cartel",
+  "description": "Student-run chip chaat and hand-spun cotton candy stall. Pre-book for Flea Mania at IIDE or request orders for small events via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
